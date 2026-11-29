@@ -5,6 +5,7 @@ All data comes from ``workshops.csv`` plus the files named ``wsNN.*`` in
 ``photos/``, ``photos/thumbs/`` and ``agendas/``. Paths are relative to this
 folder, which is the working directory of the cells during a build.
 """
+import markdown
 import base64
 import csv
 import html
@@ -166,3 +167,12 @@ def show_workshop(number):
 {summary}
 {pic}
 </div>'''))
+    presentation_file = (
+        Path(__file__).resolve().parent
+        / "presentations"
+        / f"ws{number:02d}.md"
+    )
+
+    if presentation_file.is_file():
+        content = presentation_file.read_text(encoding="utf-8")
+        display(HTML(markdown.markdown(content)))
