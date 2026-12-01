@@ -12,4 +12,4 @@ from wslib import show_workshop
 show_workshop(15)
 ```
 
-![Agenda](agendas/ws15.png)
+[View Original Workshop Agenda](agendas/ws15.png)

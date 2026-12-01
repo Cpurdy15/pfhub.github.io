@@ -416,3 +416,20 @@ article.content .ws-detail .ws-summary {
         height: 180px !important;
     }
 }
+/* Fix workshop agenda text color */
+article.content li,
+article.content li p,
+article.content li::marker {
+    color: black !important;
+}
+/* Fix current page breadcrumb text color */
+nav span[aria-current="page"],
+nav span[aria-current="page"] span {
+    color: black !important;
+}
+/* Match dropdown buttons to navigation link color */
+.myst-top-nav-dropdown button,
+.myst-top-nav-dropdown button span,
+.myst-top-nav-dropdown button svg {
+    color: #fff7E6 !important;
+}
